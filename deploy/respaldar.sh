@@ -1,6 +1,6 @@
 #!/bin/sh
 # Respaldo de una tienda publicada con deploy/docker-compose.yml: PostgreSQL, MongoDB, las fotos y los archivos
-# privados, en <carpeta>/<AAAA-MM-DD>/<tienda>/. Borra los respaldos de más de 7 días. Ver docs/deploy/README.md.
+# privados, en <carpeta>/<AAAA-MM-DD>/<tienda>/. Borra los respaldos de más de 7 días.
 #
 #   sh deploy/respaldar.sh <tienda> <archivo de la tienda> <carpeta de respaldos>
 #   sh deploy/respaldar.sh alan /opt/tiendas/alan.env /opt/tiendas/respaldos

@@ -10,7 +10,7 @@ def _ids(lista) -> str:
 
 class Command(BaseCommand):
     help = ('Suscripciones (si la tienda las activó): cierra los ciclos que no se pagaron a tiempo y crea el pedido '
-            'de los que toca cobrar, con el aviso al cliente (ver docs/deploy/README.md). Programarlo una vez al '
+            'de los que toca cobrar, con el aviso al cliente. Programarlo una vez al '
             'día; se puede correr más veces sin duplicar pedidos ni correos.')
 
     def handle(self, *args, **options):

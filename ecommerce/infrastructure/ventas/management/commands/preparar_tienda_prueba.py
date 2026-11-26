@@ -1,4 +1,4 @@
-"""Datos iniciales de una tienda recién publicada (ver docs/deploy/README.md).
+"""Datos iniciales de una tienda recién publicada.
 
 Se puede correr las veces que haga falta: solo crea lo que falta y nunca pisa lo que el admin ya cambió.
 """
